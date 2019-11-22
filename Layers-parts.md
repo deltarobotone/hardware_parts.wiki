@@ -12,10 +12,10 @@ In the history of developing Delta-Robot One all layers parts were produced by [
 1x - plywood - 6mm - File: 06_Circuit_Layer_2_6mm.dxf<br>
 1x - plywood - 6mm - File: 07_Circuit_Layer_3_6mm.dxf<br>
 <br>
-Optional:
-1x - plywood - 6mm - File: 09_Place_Layer_6mm.dxf
-1x - plywood - 6mm - File: 10_Drawing_Layer_6mm.dxf
-
+Optional:<br>
+1x - plywood - 6mm - File: 09_Place_Layer_6mm.dxf<br>
+1x - plywood - 6mm - File: 10_Drawing_Layer_6mm.dxf<br>
+<br>
 | Number | Part | Image | Material | Source | Provider |
 | --- | --- | --- | --- | --- | --- |
 | 1x | Baselayer | [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/layers_wood/layers_wood%20(3).PNG" width="100">](https://raw.githubusercontent.com/deltarobotone/image_database/master/layers_wood/layers_wood%20(3).PNG)|Recommended:<br>Plywood or<br>acrylic glas|[STL,DXF,PDF,SVG](https://github.com/deltarobotone/hardware_parts/tree/master/Lasercut)|Lasercutservice,<br>your own Lasercutter<br>or 3D-Printer|
