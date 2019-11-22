@@ -1,4 +1,4 @@
-In the history of developing Delta-Robot One all layers parts were produced by [cutcraft.de](http://cutcraft.de/) so we can recommend this shop because of the excellent quality and the friendly and helpfull team. To get the layers parts of Delta-robot One send an email to projekt@cutcraft.de including the [DXF-Files](https://github.com/deltarobotone/hardware_parts/tree/master/Lasercut/DXF) you want to order and add your material in the text like:
+In the history of developing Delta-Robot One all layers parts were produced by [cutcraft.de](http://cutcraft.de/) so we can recommend this shop because of the excellent quality and the friendly and helpfull team. To get the layers parts of Delta-robot One send an email to projekt@cutcraft.de including the [DXF-Files](https://github.com/deltarobotone/hardware_parts/tree/master/Lasercut/DXF) you want to order and add your material in the text like this (dont't forget to choose your favourite colour):
 <br>
 <br>
 1x - acrylic glass blue - 3mm - File: 00_Base_Layer_3mm.dxf<br>
