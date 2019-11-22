@@ -1,4 +1,4 @@
-| Number | Part | Image | Information | Source | Provider |
+| Number | Part | Image | Material | Source | Provider |
 | --- | --- | --- | --- | --- | --- |
 | 1x | Baselayer | [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/layers_wood/layers_wood%20(3).PNG" width="100">](https://raw.githubusercontent.com/deltarobotone/image_database/master/layers_wood/layers_wood%20(3).PNG)|Recommended:<br>Plywood or<br>acrylic glas|
 | 1x | Servolayer1 |[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/layers_wood/layers_wood%20(4).PNG" width="100">](https://raw.githubusercontent.com/deltarobotone/image_database/master/layers_wood/layers_wood%20(4).PNG)|Recommended:<br>Plywood|
