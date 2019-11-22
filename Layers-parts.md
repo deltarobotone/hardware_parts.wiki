@@ -1,5 +1,3 @@
-| Number | Part | Image | Material | Source | Provider |
-
 In the history of developing Delta-Robot One all layers parts were produced by [cutcraft.de](http://cutcraft.de/) so we can recommend this shop because of the excellent quality and the friendly and helpfull team. To get the layers parts of Delta-robot One send an email to projekt@cutcraft.de including the [DXF-Files](https://github.com/deltarobotone/hardware_parts/tree/master/Lasercut/DXF) you want to order and add your material in the text like:
 
 1x - acrylic glass blue - 3mm - File: 00_Base_Layer_3mm.dxf
@@ -17,6 +15,7 @@ Optional:
 1x - plywood - 6mm - File: 09_Place_Layer_6mm.dxf
 1x - plywood - 6mm - File: 10_Drawing_Layer_6mm.dxf
 
+| Number | Part | Image | Material | Source | Provider |
 | --- | --- | --- | --- | --- | --- |
 | 1x | Baselayer | [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/layers_wood/layers_wood%20(3).PNG" width="100">](https://raw.githubusercontent.com/deltarobotone/image_database/master/layers_wood/layers_wood%20(3).PNG)|Recommended:<br>Plywood or<br>acrylic glas|[STL,DXF,PDF,SVG](https://github.com/deltarobotone/hardware_parts/tree/master/Lasercut)|Lasercutservice,<br>your own Lasercutter<br>or 3D-Printer|
 | 1x | Servolayer1 |[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/layers_wood/layers_wood%20(4).PNG" width="100">](https://raw.githubusercontent.com/deltarobotone/image_database/master/layers_wood/layers_wood%20(4).PNG)|Recommended:<br>Plywood|[STL,DXF,PDF,SVG](https://github.com/deltarobotone/hardware_parts/tree/master/Lasercut)|Lasercutservice,<br>your own Lasercutter<br>or 3D-Printer|
