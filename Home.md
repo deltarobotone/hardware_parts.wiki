@@ -1,5 +1,3 @@
-Welcome to the hardware_parts wiki!
-
 | Part| Image|
 | --- | --- |
 | [Layers parts](https://github.com/deltarobotone/hardware_parts/wiki/Layers-parts) | [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/layers_colors/layers_colors%20(7).PNG" width="300">](https://github.com/deltarobotone/how_to_build_your_robot/wiki/Layers-parts) |
