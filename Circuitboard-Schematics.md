@@ -1,6 +1,6 @@
 # Arduino Pinout
 
-[<img src="https://github.com/deltarobotone/image_database/blob/master/drawings/drawings%20(31).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/drawings/drawings%20(31).PNG)
+[<img src="https://github.com/deltarobotone/image_database/blob/master/drawings/drawings%20(31).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/drawings/drawings%20(31).PNG)
 
 # Servomotors
 
