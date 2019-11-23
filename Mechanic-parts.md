@@ -1,1 +1,10 @@
-#---
+# Metal parts
+| Number | Part | Image | Information |
+| --- | --- | --- | --- |
+| 3x | Screw |[<img src="https://github.com/deltarobotone/image_database/blob/master/metal_parts/metal_parts%20(2).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/metal_parts/metal_parts%20(2).PNG)|M5x40mm<br>Layers assembly|
+| 4x | Screw  |[<img src="https://github.com/deltarobotone/image_database/blob/master/metal_parts/metal_parts%20(3).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/metal_parts/metal_parts%20(3).PNG)|M3x14mm<br>Layers assembly|
+| 4x | Screw|[<img src="https://github.com/deltarobotone/image_database/blob/master/metal_parts/metal_parts%20(4).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/metal_parts/metal_parts%20(4).PNG)|M3x6mm<br>Circuit board assembly|
+| 3x | Screw |[<img src="https://github.com/deltarobotone/image_database/blob/master/metal_parts/metal_parts%20(5).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/metal_parts/metal_parts%20(5).PNG)|M2.5x6mm<br>Servo assembly|
+| 4x | Spacer |[<img src="https://github.com/deltarobotone/image_database/blob/master/metal_parts/metal_parts%20(6).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/metal_parts/metal_parts%20(6).PNG)|M3x5mm<br>Layers assembly|
+| 2x | Spacer |[<img src="https://github.com/deltarobotone/image_database/blob/master/metal_parts/metal_parts%20(7).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/metal_parts/metal_parts%20(7).PNG)|M3x10mm <br>Circuit board assembly|
+| 3x | Magnet |[<img src="https://github.com/deltarobotone/image_database/blob/master/metal_parts/metal_parts%20(8).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/metal_parts/metal_parts%20(8).PNG)|Neodym-Magnet<br>2mmx10mm<br>Layers assembly|
