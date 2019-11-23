@@ -1,18 +1,23 @@
 In the history of developing Delta-Robot One all 3D-Printed parts were produced by beta-layout.com so we can recommend this shop because of the excellent quality and the easy way to get these parts. To get the One Circuit Board PCB of Delta-robot One go to [https://us.beta-layout.com/pcb/](https://us.beta-layout.com/pcb/) upload the [Extended Gerber RS-274X](https://github.com/deltarobotone/hardware_parts/tree/master/Circuit_Board/Extended_Gerber_RS-274X) and take the requiered configurations on the page. It is recommended to use the basic and prefilled configuration from beta-layout.
-<br>
+
+
 Configuration:
 Rigid PCB with 2-Layers
-<br>
+
+
 Dimensions:
 Length in inches: 3.94
 Width in inches: 3.94
 Silkscreen yes on both sides
-<br>
+
+
 Material:
 FR4, 35 µm Cu, 0.0629 inch
-<br>
+
+
 In the future we will also test the service from [aisler.net](https://aisler.net/) that is a bit cheaper an we could share and provide the board direcly from the aisler homepage.
-<br>
+
+
 | Number | Position | Part | Image | Source | Provider |
 | --- | --- | --- | --- | --- | --- |
 | 1x | PCB-Layer |One Circuit Board|[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(1).PNG" width="100">](https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(1).PNG)|[Extended Gerber](https://github.com/deltarobotone/hardware_parts/tree/master/Circuit_Board/Extended_Gerber_RS-274X)|PCB-Service|
